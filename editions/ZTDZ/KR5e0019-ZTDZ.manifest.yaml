@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5e0019/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5e0019/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太極左仙公說神符經
+  date: '2015-08-29 02:06:54.574436'
+  source:
+    repository: kanripo
+    path: KR5e0019
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5e0019_000-ZTDZ.yaml, hash: 'sha256:cac19d94a5b17f8a08a0218f72fcd004aec0e02ae6a097e72899115f18b7bce5'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5e0019_000-ZTDZ.markers.yaml, hash: 'sha256:8a5cb6bec012d39461fed8c8c8b1c6d700c1a5f2d0eff365ae3b53722587507c'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5e0019_SJB_000-240684b
+    span:
+    - body
+    - 0
+    - 2294
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:6f02dd5250ff6990c5a1a086400e922a247635e43f60310b152090ce80e5836f

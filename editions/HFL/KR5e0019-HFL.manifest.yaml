@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5e0019/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5e0019/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太極左仙公說神符經
+  date: '2015-08-29 02:06:54.574436'
+  source:
+    repository: kanripo
+    path: KR5e0019
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5e0019_000-HFL.yaml, hash: 'sha256:afb6897ba5f133ed73db83879fe58ab1c503b7d039ad4ef11a1089186b5c8384'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5e0019_000-HFL.markers.yaml, hash: 'sha256:4a932e7b3d32c3f4c3f30a64bd4dfba0ca88045c162920c63ad22162b8df95d7'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5e0019_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 2294
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:9cb12a6f09d9f3d9273a144a498715e06c688d27cc725430eb11f06d5192add1
